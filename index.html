@@ -51,6 +51,34 @@
     nav a:hover {
       opacity: 0.6;
     }
+
+    .about {
+      padding: 40px;
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .about-photo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background-color: #f0f0f0;
+      border: 1px solid #d0d0d0;
+      flex-shrink: 0;
+    }
+
+    .about-content h2 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .about-content p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
   </style>
 </head>
 <body>
@@ -64,5 +92,13 @@
       </ul>
     </nav>
   </header>
+
+  <section id="about" class="about">
+    <div class="about-photo" aria-label="Фото"></div>
+    <div class="about-content">
+      <h2>Обо мне</h2>
+      <p>Веб-дизайнер, бердвотчер</p>
+    </div>
+  </section>
 </body>
 </html>
